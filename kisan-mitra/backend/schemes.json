@@ -1,0 +1,186 @@
+[
+ {
+  "id": "pmkisan",
+  "level": "Central",
+  "cat": "income",
+  "verified": true,
+  "link": "https://pmkisan.gov.in/RegistrationFormupdated.aspx",
+  "name": {
+   "en": "PM-KISAN",
+   "te": "పీఎం-కిసాన్",
+   "hi": "पीएम-किसान"
+  },
+  "desc": {
+   "en": "₹6,000 a year in three instalments of ₹2,000 for landholding farmer families. Income-tax payers, institutional landholders and higher-income groups are excluded.",
+   "te": "భూమి ఉన్న రైతు కుటుంబాలకు సంవత్సరానికి ₹6,000, మూడు విడతల్లో ₹2,000 చొప్పున. ఆదాయపు పన్ను చెల్లించేవారు, ప్రభుత్వ ఉద్యోగులు అర్హులు కాదు.",
+   "hi": "भूमि वाले किसान परिवारों को साल में ₹6,000, तीन किस्तों में ₹2,000। आयकर दाता और सरकारी कर्मचारी पात्र नहीं।"
+  },
+  "rules": {
+   "occ": [
+    "farmer"
+   ],
+   "minAcres": 0.01,
+   "noTax": true,
+   "noGovt": true
+  },
+  "docs": [
+   "aadhaar",
+   "land",
+   "bank",
+   "phone"
+  ]
+ },
+ {
+  "id": "annadata",
+  "level": "Andhra Pradesh",
+  "cat": "income",
+  "verified": true,
+  "link": "https://annadathasukhibhava.ap.gov.in",
+  "name": {
+   "en": "Annadata Sukhibhava (AP)",
+   "te": "అన్నదాత సుఖీభవ (ఏపీ)",
+   "hi": "अन्नदाता सुखीभव (आंध्र प्रदेश)"
+  },
+  "desc": {
+   "en": "₹20,000 a year for eligible Andhra Pradesh farmer families: ₹6,000 from PM-KISAN plus ₹14,000 from the state. Small, marginal and tenant farmers; you must be a PM-KISAN beneficiary (tenant farmers need a tenant card).",
+   "te": "అర్హులైన ఏపీ రైతు కుటుంబాలకు సంవత్సరానికి ₹20,000: పీఎం-కిసాన్ ₹6,000 + రాష్ట్రం ₹14,000. చిన్న, సన్నకారు, కౌలు రైతులు.",
+   "hi": "आंध्र प्रदेश के पात्र किसानों को साल में ₹20,000: पीएम-किसान ₹6,000 + राज्य ₹14,000। छोटे, सीमांत और किरायेदार किसान।"
+  },
+  "rules": {
+   "occ": [
+    "farmer",
+    "tenant"
+   ],
+   "state": "Andhra Pradesh",
+   "maxAcres": 5,
+   "noTax": true,
+   "noGovt": true
+  },
+  "docs": [
+   "aadhaar",
+   "land",
+   "bank",
+   "tenant",
+   "phone"
+  ]
+ },
+ {
+  "id": "kcc",
+  "level": "Central",
+  "cat": "credit",
+  "verified": false,
+  "link": "https://www.myscheme.gov.in",
+  "name": {
+   "en": "Kisan Credit Card (KCC)",
+   "te": "కిసాన్ క్రెడిట్ కార్డ్ (కేసీసీ)",
+   "hi": "किसान क्रेडिट कार्ड (केसीसी)"
+  },
+  "desc": {
+   "en": "Low-interest crop loans from banks on a simple card, so you need not borrow from moneylenders. Open to farmers, tenant farmers and sharecroppers.",
+   "te": "బ్యాంకుల నుండి తక్కువ వడ్డీకి పంట రుణం. వడ్డీ వ్యాపారులపై ఆధారపడాల్సిన అవసరం లేదు.",
+   "hi": "बैंक से कम ब्याज पर फसल ऋण, साहूकार पर निर्भरता नहीं। किसान और बटाईदार पात्र।"
+  },
+  "rules": {
+   "occ": [
+    "farmer",
+    "tenant"
+   ]
+  },
+  "docs": [
+   "aadhaar",
+   "land",
+   "bank",
+   "photo"
+  ]
+ },
+ {
+  "id": "pmfby",
+  "level": "Central",
+  "cat": "insurance",
+  "verified": false,
+  "link": "https://pmfby.gov.in",
+  "name": {
+   "en": "PM Fasal Bima Yojana",
+   "te": "పీఎం ఫసల్ బీమా యోజన",
+   "hi": "पीएम फसल बीमा योजना"
+  },
+  "desc": {
+   "en": "Low-premium crop insurance against drought, floods, pests and other losses.",
+   "te": "కరువు, వరదలు, తెగుళ్ల వల్ల నష్టానికి తక్కువ ప్రీమియంతో పంట బీమా.",
+   "hi": "सूखा, बाढ़, कीट से नुकसान पर कम प्रीमियम में फसल बीमा।"
+  },
+  "rules": {
+   "occ": [
+    "farmer",
+    "tenant"
+   ]
+  },
+  "docs": [
+   "aadhaar",
+   "land",
+   "bank",
+   "tenant"
+  ]
+ },
+ {
+  "id": "pmkmy",
+  "level": "Central",
+  "cat": "pension",
+  "verified": false,
+  "link": "https://maandhan.in",
+  "name": {
+   "en": "PM Kisan Maan Dhan (pension)",
+   "te": "పీఎం కిసాన్ మాన్ ధన్ (పింఛన్)",
+   "hi": "पीएम किसान मान धन (पेंशन)"
+  },
+  "desc": {
+   "en": "Monthly pension of ₹3,000 after age 60 for small and marginal farmers who join between ages 18 and 40.",
+   "te": "18–40 ఏళ్ల చిన్న, సన్నకారు రైతులకు 60 ఏళ్ల తర్వాత నెలకు ₹3,000 పింఛన్.",
+   "hi": "18–40 वर्ष के छोटे किसानों को 60 वर्ष के बाद ₹3,000 मासिक पेंशन।"
+  },
+  "rules": {
+   "occ": [
+    "farmer"
+   ],
+   "maxAcres": 5,
+   "minAge": 18,
+   "maxAge": 40,
+   "noTax": true
+  },
+  "docs": [
+   "aadhaar",
+   "land",
+   "bank",
+   "phone"
+  ]
+ },
+ {
+  "id": "kusum",
+  "level": "Central",
+  "cat": "energy",
+  "verified": false,
+  "link": "https://pmkusum.mnre.gov.in",
+  "name": {
+   "en": "PM-KUSUM (solar pumps)",
+   "te": "పీఎం-కుసుమ్ (సోలార్ పంపులు)",
+   "hi": "पीएम-कुसुम (सोलर पंप)"
+  },
+  "desc": {
+   "en": "Subsidy to install solar irrigation pumps and cut diesel and power costs.",
+   "te": "డీజిల్, విద్యుత్ ఖర్చు తగ్గించడానికి సోలార్ పంపులకు సబ్సిడీ.",
+   "hi": "डीजल और बिजली खर्च घटाने के लिए सोलर पंप पर सब्सिडी।"
+  },
+  "rules": {
+   "occ": [
+    "farmer"
+   ],
+   "minAcres": 0.01
+  },
+  "docs": [
+   "aadhaar",
+   "land",
+   "bank",
+   "photo"
+  ]
+ }
+]

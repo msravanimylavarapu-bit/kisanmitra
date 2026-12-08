@@ -1,0 +1,13 @@
+# Optional: starts a local PostgreSQL for development.  Run: docker compose up -d
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: kisan
+      POSTGRES_PASSWORD: kisan
+      POSTGRES_DB: kisan
+    ports: ["5433:5432"]
+    volumes: ["kisan_pgdata:/var/lib/postgresql/data"]
+volumes:
+  kisan_pgdata:
