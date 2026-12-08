@@ -2,7 +2,7 @@
 require("dotenv").config();
 const GEMINI_MODEL = String(process.env.GEMINI_MODEL || "gemini-flash-lite-latest").trim();
 
-
+const cors = require("cors");
 const express = require("express");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
@@ -124,6 +124,10 @@ const q = (text, params) => pool.query(text, params);
 // ==========================================
 
 const app = express();
+app.use(cors({
+    origin: "https://kisannmitra-eight.vercel.app",
+    credentials: true
+}));
 
 if (PROD) {
   app.set("trust proxy", 1);
