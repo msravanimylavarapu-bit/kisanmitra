@@ -394,12 +394,12 @@ export default function App() {
             <span className="connection-status-text">{connectionText}</span>
           </button>
           {token && <button className="sm alt" onClick={logout}>{t("out")}</button>}
-          <select value={lang} onChange={e => setLang(e.target.value)} style={{ width: "auto", margin: 0 }}>
+          <select id="languageSelect" name="language" value={lang} onChange={e => setLang(e.target.value)} style={{ width: "auto", margin: 0 }}>
             <option value="en">English</option><option value="te">తెలుగు</option><option value="hi">हिन्दी</option>
           </select>
           <label className="theme-control">
             <span className="sr-only">{t("theme")}</span>
-            <select aria-label={t("theme")} value={theme} onChange={e => setTheme(e.target.value)}>
+            <select id="themeSelect" name="theme" aria-label={t("theme")} value={theme} onChange={e => setTheme(e.target.value)}>
               <option value="auto">{t("themeAuto")}</option>
               <option value="light">{t("themeLight")}</option>
               <option value="dark">{t("themeDark")}</option>
